@@ -1,0 +1,17 @@
+# Raw and cleaned data (not committed)
+data/
+cleaned_data/
+
+# Python environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
